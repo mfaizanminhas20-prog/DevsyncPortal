@@ -672,8 +672,6 @@ public class DevSyncPortalGUI extends JFrame {
         JPanel panel = new JPanel(new BorderLayout());
         panel.setBackground(Color.WHITE);
         panel.setBorder(BorderFactory.createEmptyBorder(20, 20, 20, 20));
-
-        // Create announcement panel
         JPanel createPanel = new JPanel(new GridBagLayout());
         createPanel.setBackground(Color.WHITE);
         createPanel.setBorder(BorderFactory.createTitledBorder("Create New Announcement"));
